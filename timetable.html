@@ -1,0 +1,152 @@
+
+<html>
+<head>
+<title>
+Timetable
+</title>
+<style>
+body {
+    font-family: arial;
+    background-color: #f0f0f0;
+}
+table {
+    margin: 70px auto;
+    border-collapse: collapse;
+    border: 2px solid #2A2A72;
+}
+td, th {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #666;
+}
+th {
+    background-color: #2A2A72;
+    color: white;
+    border: 1px solid #444;
+}
+tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+tr:hover {
+    background-color: #e0e0ff;
+}
+.lunch {
+    background-color: #FFDAB9;
+    font-weight: bold;
+}
+.course-table {
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+<body>
+<h1 align="center">Time Table</h1>
+<hr>
+<table border="1" align="center">
+<tr >
+    <th>Day</th>
+    <th>9:00-10:00</th>
+    <th>10:00-11:00</th>
+    <th>11:00-12:00</th>
+    <th>12:00-1:00</th>
+    <th>1:00-2:00</th>
+    <th>2:00-3:00</th>
+    <th>3:00-4:00</th>
+    <th>4:00-5:00</th>
+    <th>5:00-6:00</th>
+</tr>
+<tr>
+    <td>Monday</td>
+    <td></td>
+    <td>DSA</td>
+    <td>OT</td>
+    <td>DM</td>
+    <td class="lunch" rowspan="2">Lunch Break</td>
+    <td>BEEE</td>
+    <td></td>
+    <td>Calculus</td>
+    <td>DSA</td>
+</tr>
+<tr>
+    <td>Tuesday</td>
+    <td></td>
+    <td>OT</td>
+    <td></td>
+    <td>DM</td>
+    <td></td>
+    <td>DSA</td>
+    <td></td>
+    <td>Calculus</td>
+</tr>
+<tr>
+    <td>Wednesday</td>
+    <td></td>
+    <td>DSA</td>
+    <td>DSA</td>
+    <td class="lunch" rowspan="3">Lunch Break</td>
+    <td></td>
+    <td colspan="4">Design Thinking</td>
+</tr>
+<tr>
+    <td>Thursday</td>
+    <td>DSA</td>
+    <td>DS Lab</td>
+    <td>DS Lab</td>
+    <td>BEEE</td>
+    <td colspan="4"></td>
+</tr>
+<tr>
+    <td>Friday</td>
+    <td>Calculus</td>
+    <td></td>
+    <td>BEEE</td>
+    <td>DM</td>
+    <td colspan="3">WP Lab</td>
+</tr>
+</table>
+
+<table class="course-table" border="1">
+<tr>
+    <th>Course Code</th>
+    <th>Subject</th>
+    <th>Name of the Faculty</th>
+</tr>
+<tr>
+    <td>MA1162</td>
+    <td>Calculus</td>
+    <td>Deepika</td>
+</tr>
+<tr>
+    <td>CS1162</td>
+    <td>DSA</td>
+    <td>Venkateswara Rao</td>
+</tr>
+<tr>
+    <td>MA1162</td>
+    <td>DM</td>
+    <td>Ramalinga Swamy</td>
+</tr>
+<tr>
+    <td>CS1162</td>
+    <td>Web Programming</td>
+    <td>Suresh Babu</td>
+</tr>
+<tr>
+    <td>EE1162</td>
+    <td>BEEE</td>
+    <td>Debasmita Panda</td>
+</tr>
+<tr>
+    <td>CS1162</td>
+    <td>Optimisation Techniques</td>
+    <td>Sujit Das</td>
+</tr>
+<tr>
+    <td>MA1162</td>
+    <td>Design Thinking</td>
+    <td>Manish</td>
+</tr>
+</table>
+</body>
+</html>
